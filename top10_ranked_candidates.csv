@@ -1,0 +1,290 @@
+address,career_objective,skills,educational_institution_name,degree_names,passing_years,educational_results,result_types,major_field_of_studies,professional_company_names,company_urls,start_dates,end_dates,related_skils_in_job,positions,locations,responsibilities,extra_curricular_activity_types,extra_curricular_organization_names,extra_curricular_organization_links,role_positions,languages,proficiency_levels,certification_providers,certification_skills,online_links,issue_dates,expiry_dates,﻿job_position_name,educationaL_requirements,experiencere_requirement,age_requirement,responsibilities.1,skills_required,matched_score,resume_text,clean_resume,similarity_score,Rank,fit_percentage
+,,"['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server']","['Madras University', 'SRM University (SRMU)']","['B.Com', 'MBA']","['2017', '2019']","['N/A', 'N/A']","['N/A', 'N/A']","['Commerce', 'N/A']",['Geakminds Inc'],['N/A'],['Jan 2018'],['Ongoing'],"[['Data Science', 'Machine Learning', 'Statistical Analysis', 'Azure', 'Python', 'SQL']]",['Associate Data Science Engineer'],['N/A'],"Machine Learning Design
+Data Analysis
+Model Training
+AI Integration
+Innovation
+Cross-Functional Collaboration
+Model Deployment
+Documentation
+Analytical Skills
+Communication
+Team Collaboration",['Certification'],['Udacity'],['N/A'],['Data Analyst Nano Degree'],,,,,,,,AI Engineer,"Bachelors or Masters degree in Computer Science, Engineering, or a related field.",,,"Machine Learning Design
+Data Analysis
+Model Training
+AI Integration
+Innovation
+Cross-Functional Collaboration
+Model Deployment
+Documentation
+Analytical Skills
+Communication
+Team Collaboration","Python
+R or Java
+TensorFlow
+PyTorch
+Scikit-learn.",0.75," ['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server'] ['Commerce', 'N/A'] ['Geakminds Inc'] Machine Learning Design
+Data Analysis
+Model Training
+AI Integration
+Innovation
+Cross-Functional Collaboration
+Model Deployment
+Documentation
+Analytical Skills
+Communication
+Team Collaboration AI Engineer",data analyst database management data integration machine learning natural language processing artificial intelligence deep learning python sql data science tableau powerbi business analysis aws lambda spark pyspark azure sql server commerce n geakminds inc machine learning design data analysis model training ai integration innovation cross functional collaboration model deployment documentation analytical skills communication team collaboration ai engineer,0.242977623,1,100
+,,"['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server']","['Madras University', 'SRM University (SRMU)']","['B.Com', 'MBA']","['2017', '2019']","['N/A', 'N/A']","['N/A', 'N/A']","['Commerce', 'N/A']",['Geakminds Inc'],['N/A'],['Jan 2018'],['Ongoing'],"[['Data Science', 'Machine Learning', 'Statistical Analysis', 'Azure', 'Python', 'SQL']]",['Associate Data Science Engineer'],['N/A'],"Data Platform Design
+Data Pipeline Development
+ETL Processes
+SQL Query Optimization
+Data Integration & Transformation
+Data Modeling
+Stakeholder Collaboration
+Data Quality Monitoring
+Continuous Learning",['Certification'],['Udacity'],['N/A'],['Data Analyst Nano Degree'],,,,,,,,Data Engineer,Bachelor of Science (BSc),5 to 8 years,,"Data Platform Design
+Data Pipeline Development
+ETL Processes
+SQL Query Optimization
+Data Integration & Transformation
+Data Modeling
+Stakeholder Collaboration
+Data Quality Monitoring
+Continuous Learning","Azure
+Big Data
+Data Analytics
+ETL Tools
+Power BI
+SQL",0.716666667," ['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server'] ['Commerce', 'N/A'] ['Geakminds Inc'] Data Platform Design
+Data Pipeline Development
+ETL Processes
+SQL Query Optimization
+Data Integration & Transformation
+Data Modeling
+Stakeholder Collaboration
+Data Quality Monitoring
+Continuous Learning Data Engineer",data analyst database management data integration machine learning natural language processing artificial intelligence deep learning python sql data science tableau powerbi business analysis aws lambda spark pyspark azure sql server commerce n geakminds inc data platform design data pipeline development etl processes sql query optimization data integration transformation data modeling stakeholder collaboration data quality monitoring continuous learning data engineer,0.235553099,2,96.94
+,,"['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server']","['Madras University', 'SRM University (SRMU)']","['B.Com', 'MBA']","['2017', '2019']","['N/A', 'N/A']","['N/A', 'N/A']","['Commerce', 'N/A']",['Geakminds Inc'],['N/A'],['Jan 2018'],['Ongoing'],"[['Data Science', 'Machine Learning', 'Statistical Analysis', 'Azure', 'Python', 'SQL']]",['Associate Data Science Engineer'],['N/A'],"Machinery Maintenance
+Troubleshooting
+Report Preparation
+Log Maintenance",['Certification'],['Udacity'],['N/A'],['Data Analyst Nano Degree'],,,,,,,,Mechanical Engineer,"Bachelor of Science (BSc) in Mechanical Engineering, Diploma in Mechanical",2 to 5 years,Age 25 to 40 years,"Machinery Maintenance
+Troubleshooting
+Report Preparation
+Log Maintenance","Maintenance  and Troubleshooting
+Mechanical",0.35," ['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server'] ['Commerce', 'N/A'] ['Geakminds Inc'] Machinery Maintenance
+Troubleshooting
+Report Preparation
+Log Maintenance Mechanical Engineer",data analyst database management data integration machine learning natural language processing artificial intelligence deep learning python sql data science tableau powerbi business analysis aws lambda spark pyspark azure sql server commerce n geakminds inc machinery maintenance troubleshooting report preparation log maintenance mechanical engineer,0.231040509,3,95.09
+,I am a fresher business analyst with a knack for building applications that use machine learning and deep learning.,"['Business Analyst', 'Data Analysis', 'Machine Learning', 'Python', 'C++', 'DotNet', 'Java', 'PyTorch']","['Institute of Technology, Banaras Hindu University']",['B.Tech (Civil)'],['2019'],['N/A'],['N/A'],['Civil'],['CITI'],['N/A'],['March 2019'],['June 2020'],"[['Data Analysis', 'Machine Learning']]",['Financial Business Analyst Intern'],['N/A'],"Data Platform Design
+Data Pipeline Development
+ETL Processes
+SQL Query Optimization
+Data Integration & Transformation
+Data Modeling
+Stakeholder Collaboration
+Data Quality Monitoring
+Continuous Learning",['TEAM LEAD'],['BHU Civil Planning for Modern City'],['N/A'],['Team Lead'],,,,,,,,Data Engineer,Bachelor of Science (BSc),5 to 8 years,,"Data Platform Design
+Data Pipeline Development
+ETL Processes
+SQL Query Optimization
+Data Integration & Transformation
+Data Modeling
+Stakeholder Collaboration
+Data Quality Monitoring
+Continuous Learning","Azure
+Big Data
+Data Analytics
+ETL Tools
+Power BI
+SQL",0.65,"I am a fresher business analyst with a knack for building applications that use machine learning and deep learning. ['Business Analyst', 'Data Analysis', 'Machine Learning', 'Python', 'C++', 'DotNet', 'Java', 'PyTorch'] ['Civil'] ['CITI'] Data Platform Design
+Data Pipeline Development
+ETL Processes
+SQL Query Optimization
+Data Integration & Transformation
+Data Modeling
+Stakeholder Collaboration
+Data Quality Monitoring
+Continuous Learning Data Engineer",fresher business analyst knack building applications use machine learning deep learning business analyst data analysis machine learning python c dotnet java pytorch civil citi data platform design data pipeline development etl processes sql query optimization data integration transformation data modeling stakeholder collaboration data quality monitoring continuous learning data engineer,0.220134422,4,90.6
+,,"['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server']","['Madras University', 'SRM University (SRMU)']","['B.Com', 'MBA']","['2017', '2019']","['N/A', 'N/A']","['N/A', 'N/A']","['Commerce', 'N/A']",['Geakminds Inc'],['N/A'],['Jan 2018'],['Ongoing'],"[['Data Science', 'Machine Learning', 'Statistical Analysis', 'Azure', 'Python', 'SQL']]",['Associate Data Science Engineer'],['N/A'],"Apparel Sourcing
+Quality Garment Sourcing
+Reliable Partner
+Buyer/Vendor Communication",['Certification'],['Udacity'],['N/A'],['Data Analyst Nano Degree'],,,,,,,,Business Development Executive,Bachelor/Honors,1 to 3 years,Age 22 to 30 years,"Apparel Sourcing
+Quality Garment Sourcing
+Reliable Partner
+Buyer/Vendor Communication","Fast typing skill
+IELTSInternet browsing & online work ability.",0.45," ['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server'] ['Commerce', 'N/A'] ['Geakminds Inc'] Apparel Sourcing
+Quality Garment Sourcing
+Reliable Partner
+Buyer/Vendor Communication Business Development Executive",data analyst database management data integration machine learning natural language processing artificial intelligence deep learning python sql data science tableau powerbi business analysis aws lambda spark pyspark azure sql server commerce n geakminds inc apparel sourcing quality garment sourcing reliable partner buyer vendor communication business development executive,0.218907654,5,90.09
+,I am a fresher business analyst with a knack for building applications that use machine learning and deep learning.,"['Business Analyst', 'Data Analysis', 'Machine Learning', 'Python', 'C++', 'DotNet', 'Java', 'PyTorch']","['Institute of Technology, Banaras Hindu University']",['B.Tech (Civil)'],['2019'],['N/A'],['N/A'],['Civil'],['CITI'],['N/A'],['March 2019'],['June 2020'],"[['Data Analysis', 'Machine Learning']]",['Financial Business Analyst Intern'],['N/A'],"Machine Learning Design
+Data Analysis
+Model Training
+AI Integration
+Innovation
+Cross-Functional Collaboration
+Model Deployment
+Documentation
+Analytical Skills
+Communication
+Team Collaboration",['TEAM LEAD'],['BHU Civil Planning for Modern City'],['N/A'],['Team Lead'],,,,,,,,AI Engineer,"Bachelors or Masters degree in Computer Science, Engineering, or a related field.",,,"Machine Learning Design
+Data Analysis
+Model Training
+AI Integration
+Innovation
+Cross-Functional Collaboration
+Model Deployment
+Documentation
+Analytical Skills
+Communication
+Team Collaboration","Python
+R or Java
+TensorFlow
+PyTorch
+Scikit-learn.",0.816666667,"I am a fresher business analyst with a knack for building applications that use machine learning and deep learning. ['Business Analyst', 'Data Analysis', 'Machine Learning', 'Python', 'C++', 'DotNet', 'Java', 'PyTorch'] ['Civil'] ['CITI'] Machine Learning Design
+Data Analysis
+Model Training
+AI Integration
+Innovation
+Cross-Functional Collaboration
+Model Deployment
+Documentation
+Analytical Skills
+Communication
+Team Collaboration AI Engineer",fresher business analyst knack building applications use machine learning deep learning business analyst data analysis machine learning python c dotnet java pytorch civil citi machine learning design data analysis model training ai integration innovation cross functional collaboration model deployment documentation analytical skills communication team collaboration ai engineer,0.218010035,6,89.72
+,,"['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server']","['Madras University', 'SRM University (SRMU)']","['B.Com', 'MBA']","['2017', '2019']","['N/A', 'N/A']","['N/A', 'N/A']","['Commerce', 'N/A']",['Geakminds Inc'],['N/A'],['Jan 2018'],['Ongoing'],"[['Data Science', 'Machine Learning', 'Statistical Analysis', 'Azure', 'Python', 'SQL']]",['Associate Data Science Engineer'],['N/A'],"Design Review
+Coordination
+Proposal Preparation
+Feasibility Analysis
+Software Utilization
+Supervision
+Technical Support
+Submission Review
+Progress Reporting
+Compliance
+Site Visits",['Certification'],['Udacity'],['N/A'],['Data Analyst Nano Degree'],,,,,,,,Civil Engineer,B.Sc in Civil Engineering from a reputed university.,At least 5 years,Age at least 30 years,"Design Review
+Coordination
+Proposal Preparation
+Feasibility Analysis
+Software Utilization
+Supervision
+Technical Support
+Submission Review
+Progress Reporting
+Compliance
+Site Visits","AutoCAD
+ETABS
+Microsoft Office Suite
+MS Project",0.48," ['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server'] ['Commerce', 'N/A'] ['Geakminds Inc'] Design Review
+Coordination
+Proposal Preparation
+Feasibility Analysis
+Software Utilization
+Supervision
+Technical Support
+Submission Review
+Progress Reporting
+Compliance
+Site Visits Civil Engineer",data analyst database management data integration machine learning natural language processing artificial intelligence deep learning python sql data science tableau powerbi business analysis aws lambda spark pyspark azure sql server commerce n geakminds inc design review coordination proposal preparation feasibility analysis software utilization supervision technical support submission review progress reporting compliance site visits civil engineer,0.21559825,7,88.73
+,,"['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server']","['Madras University', 'SRM University (SRMU)']","['B.Com', 'MBA']","['2017', '2019']","['N/A', 'N/A']","['N/A', 'N/A']","['Commerce', 'N/A']",['Geakminds Inc'],['N/A'],['Jan 2018'],['Ongoing'],"[['Data Science', 'Machine Learning', 'Statistical Analysis', 'Azure', 'Python', 'SQL']]",['Associate Data Science Engineer'],['N/A'],"Technical Support
+Troubleshooting
+Collaboration
+Documentation
+System Monitoring
+Software Deployment
+Training & Mentorship
+Industry Trends
+Field Visits
+
+
+
+
+",['Certification'],['Udacity'],['N/A'],['Data Analyst Nano Degree'],,,,,,,,Senior Software Engineer,B.Sc in Computer Science & Engineering from a reputed university.,At least 1 year,,"Technical Support
+Troubleshooting
+Collaboration
+Documentation
+System Monitoring
+Software Deployment
+Training & Mentorship
+Industry Trends
+Field Visits
+
+
+
+
+",,0.65," ['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server'] ['Commerce', 'N/A'] ['Geakminds Inc'] Technical Support
+Troubleshooting
+Collaboration
+Documentation
+System Monitoring
+Software Deployment
+Training & Mentorship
+Industry Trends
+Field Visits
+
+
+
+
+ Senior Software Engineer",data analyst database management data integration machine learning natural language processing artificial intelligence deep learning python sql data science tableau powerbi business analysis aws lambda spark pyspark azure sql server commerce n geakminds inc technical support troubleshooting collaboration documentation system monitoring software deployment training mentorship industry trends field visits senior software engineer,0.21185203,8,87.19
+,,"['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server']","['Madras University', 'SRM University (SRMU)']","['B.Com', 'MBA']","['2017', '2019']","['N/A', 'N/A']","['N/A', 'N/A']","['Commerce', 'N/A']",['Geakminds Inc'],['N/A'],['Jan 2018'],['Ongoing'],"[['Data Science', 'Machine Learning', 'Statistical Analysis', 'Azure', 'Python', 'SQL']]",['Associate Data Science Engineer'],['N/A'],"Project Design
+Data Analysis
+ACCORD/Alliance Knowledge
+BNBC Standards
+Cost Estimation
+Feasibility Studies
+Documentation
+Compliance
+Site Monitoring
+Policy Enforcement
+Legal Compliance
+Data Management
+Team Collaboration",['Certification'],['Udacity'],['N/A'],['Data Analyst Nano Degree'],,,,,,,,Project Coordinator (Civil),•Bachelor of Business Administration (BBA) in Human Resource Management,5 to 10 years,Age 30 to 40 years,"Project Design
+Data Analysis
+ACCORD/Alliance Knowledge
+BNBC Standards
+Cost Estimation
+Feasibility Studies
+Documentation
+Compliance
+Site Monitoring
+Policy Enforcement
+Legal Compliance
+Data Management
+Team Collaboration","Auto CAD 2D 3D
+Civil 3D
+Civil Construction
+Civil Engineering",0.65," ['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server'] ['Commerce', 'N/A'] ['Geakminds Inc'] Project Design
+Data Analysis
+ACCORD/Alliance Knowledge
+BNBC Standards
+Cost Estimation
+Feasibility Studies
+Documentation
+Compliance
+Site Monitoring
+Policy Enforcement
+Legal Compliance
+Data Management
+Team Collaboration Project Coordinator (Civil)",data analyst database management data integration machine learning natural language processing artificial intelligence deep learning python sql data science tableau powerbi business analysis aws lambda spark pyspark azure sql server commerce n geakminds inc project design data analysis accord alliance knowledge bnbc standards cost estimation feasibility studies documentation compliance site monitoring policy enforcement legal compliance data management team collaboration project coordinator civil,0.211754883,9,87.15
+,,"['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server']","['Madras University', 'SRM University (SRMU)']","['B.Com', 'MBA']","['2017', '2019']","['N/A', 'N/A']","['N/A', 'N/A']","['Commerce', 'N/A']",['Geakminds Inc'],['N/A'],['Jan 2018'],['Ongoing'],"[['Data Science', 'Machine Learning', 'Statistical Analysis', 'Azure', 'Python', 'SQL']]",['Associate Data Science Engineer'],['N/A'],"Design Creation
+CAD Drawings
+Design Optimization
+Team Collaboration
+Compliance Assurance
+Design Reviews
+Manufacturing Support
+Documentation",['Certification'],['Udacity'],['N/A'],['Data Analyst Nano Degree'],,,,,,,,Mechanical Designer,Bachelor’s degree in Mechanical Engineering from a reputed institute.,At least 5 years,Age at least 24 years,"Design Creation
+CAD Drawings
+Design Optimization
+Team Collaboration
+Compliance Assurance
+Design Reviews
+Manufacturing Support
+Documentation","AutoCAD
+Solidworks",0.35," ['Data Analyst', 'Database Management', 'Data Integration', 'Machine Learning', 'Natural Language Processing', 'Artificial Intelligence', 'Deep Learning', 'Python', 'SQL', 'Data Science', 'Tableau', 'PowerBi', 'Business Analysis', 'AWS Lambda', 'Spark', 'PySpark', 'Azure', 'SQL Server'] ['Commerce', 'N/A'] ['Geakminds Inc'] Design Creation
+CAD Drawings
+Design Optimization
+Team Collaboration
+Compliance Assurance
+Design Reviews
+Manufacturing Support
+Documentation Mechanical Designer",data analyst database management data integration machine learning natural language processing artificial intelligence deep learning python sql data science tableau powerbi business analysis aws lambda spark pyspark azure sql server commerce n geakminds inc design creation cad drawings design optimization team collaboration compliance assurance design reviews manufacturing support documentation mechanical designer,0.209526928,10,86.23
